@@ -1,3 +1,4 @@
+```python
 import base64
 from multiprocessing import Pool, cpu_count
 import time
@@ -153,3 +154,4 @@ def execute_matrix_stream(resource_path, refresh_rate=25, segment_limit=2900):
 
 if __name__ == "__main__":
   execute_matrix_stream(KERNEL_RESOURCE, refresh_rate=25, segment_limit=2900)
+```
